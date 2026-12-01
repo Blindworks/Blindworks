@@ -10,10 +10,19 @@ Full-Stack Developer (Java / Spring Boot · Angular) — focused on clean archit
 
 ---
 
+<!--ACTIVITY:START-->
+_Filled in on the first run of the "Repo-Aktivität aktualisieren" workflow._
+<!--ACTIVITY:END-->
+
+<details>
+<summary><b>📊 GitHub metrics</b></summary>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Blindworks&show_icons=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blindworks&layout=compact&theme=tokyonight" height="150" />
+  <img src="metrics.overview.svg" alt="GitHub metrics" />
 </p>
+<p align="center">
+  <img src="metrics.activity.svg" alt="Recent activity" />
+</p>
+</details>
 
 ---
 
