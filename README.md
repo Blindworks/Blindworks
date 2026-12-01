@@ -20,11 +20,11 @@ Full-Stack Developer (Java / Spring Boot · Angular) — focused on clean archit
 | Repository | Language | Commits 7d | Commits 30d | Open PRs | Merged PRs 30d | Last push |
 |:---|:---|---:|---:|---:|---:|:---|
 | [household-manager](https://github.com/Blindworks/household-manager) | Java | 64 🔥🔥🔥 | 65 | 2 | 50 | just now |
-| 🔒 Private project A | Java | 20 🔥🔥 | 20 | 1 | 20 | 2 days ago |
+| 🔒 [praxis_manager](https://github.com/Blindworks/praxis_manager) | Java | 20 🔥🔥 | 20 | 1 | 20 | 2 days ago |
 | [Blindworks](https://github.com/Blindworks/Blindworks) | Python | 2 | 2 | 0 | 1 | just now |
-| 🔒 Private project B | Java | 0 | 6 | 3 | 6 | 9 days ago |
+| 🔒 [unbescheiden](https://github.com/Blindworks/unbescheiden) | Java | 0 | 6 | 3 | 6 | 9 days ago |
 
-<sub>Commits counted on default branches. Auto-updated 2026-12-01 17:49 CET.</sub>
+<sub>Commits counted on default branches. Auto-updated 2026-12-01 17:51 CET.</sub>
 <!--ACTIVITY:END-->
 
 <details>
