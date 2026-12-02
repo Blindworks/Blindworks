@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "17 */6 * * *"   # alle 6 Stunden
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "scripts/**"
+      - ".github/workflows/**"
 
 permissions:
   contents: write
