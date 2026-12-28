@@ -15,7 +15,7 @@ Full-Stack Developer (Java / Spring Boot · Angular) — focused on clean archit
   <img src="activity.svg" alt="Repository activity" width="100%" />
 </p>
 
-<p align="center"><sub>[kehrio](https://github.com/Blindworks/kehrio) · [household-manager](https://github.com/Blindworks/household-manager) · [praxis_manager](https://github.com/Blindworks/praxis_manager) · [teller_statt_tonne](https://github.com/Blindworks/teller_statt_tonne) · [Blindworks](https://github.com/Blindworks/Blindworks)</sub></p>
+<p align="center"><sub>[kehrio](https://github.com/Blindworks/kehrio) · [household-manager](https://github.com/Blindworks/household-manager) · [teller_statt_tonne](https://github.com/Blindworks/teller_statt_tonne) · [praxis_manager](https://github.com/Blindworks/praxis_manager) · [Blindworks](https://github.com/Blindworks/Blindworks) · [alfred](https://github.com/Blindworks/alfred)</sub></p>
 <!--ACTIVITY:END-->
 
 <details>
